@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Contact | TAHA Services Consulting 710</title>
+<meta name="description" content="Contactez TAHA Services Consulting 710 pour un devis ou une question : téléphone, WhatsApp, e-mail.">
+<meta name="theme-color" content="#0b2a52">
+<meta property="og:title" content="Contact | TAHA Services Consulting 710"><meta property="og:description" content="Contactez TAHA Services Consulting 710 pour un devis ou une question : téléphone, WhatsApp, e-mail."><meta property="og:type" content="website">
+<link rel="icon" href="images/logo.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
+<script>document.documentElement.classList.add("js")</script>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a href="index.html" aria-label="TAHA Services Consulting 710, accueil"><img src="images/logo.webp" alt="TAHA Services Consulting 710"></a>
+    <button class="burger" id="burger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="nav"><svg width="28" height="28" viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M3 8h22M3 14h22M3 20h22"/></svg></button>
+    <nav id="nav" aria-label="Navigation principale"><a href="index.html">Accueil</a><a href="services.html">Services</a><a href="realisations.html">Réalisations</a><a href="apropos.html">À propos</a><a class="btn" href="contact.html" aria-current="page">Demander un devis</a></nav>
+  </div>
+</header>
+<main>
+<section class="banner"><div class="wrap"><h1>Parlons de votre projet</h1><p>Une question ou une demande de devis ? Écrivez-nous, nous vous répondons.</p></div></section>
+<section>
+  <div class="wrap contact-grid">
+    <div class="info">
+      <div><small>Téléphone et WhatsApp</small><a class="js-phone" href="tel:+221769315518">+221 76 931 55 18</a></div>
+      <div><small>E-mail</small><a class="js-email" href="mailto:khadysakho6@gmail.com">khadysakho6@gmail.com</a></div>
+      <div><small>Adresse</small><span class="js-addr">Mbour II, Thiès, Sénégal</span></div>
+      <a class="more" href="https://www.google.com/maps/search/?api=1&amp;query=Mbour+II+Thi%C3%A8s+S%C3%A9n%C3%A9gal" target="_blank" rel="noopener" style="margin-top:0;justify-self:start">Voir sur Google Maps</a>
+    </div>
+    <form id="contactForm">
+      <label>Votre nom<input name="name" required minlength="2" autocomplete="name"></label>
+      <label>Téléphone<input name="phone" type="tel" required autocomplete="tel"></label>
+      <label>E-mail <span>(facultatif)</span><input name="email" type="email" autocomplete="email"></label>
+      <label>Votre projet<textarea name="message" rows="4" required minlength="5" placeholder="Décrivez votre projet en quelques lignes"></textarea></label>
+      <label class="hp" aria-hidden="true">Ne pas remplir<input name="website" tabindex="-1" autocomplete="off"></label>
+      <div class="actions"><button class="btn" type="submit">Envoyer le message</button><button class="btn navy" type="button" id="waBtn">Envoyer sur WhatsApp</button></div>
+      <p class="form-feedback" id="formFeedback" role="status"></p>
+    </form>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <span>© <span class="y"></span> TAHA Services Consulting 710</span>
+    <span class="flinks"><a class="js-phone" href="tel:+221769315518">+221 76 931 55 18</a><a class="js-email" href="mailto:khadysakho6@gmail.com">khadysakho6@gmail.com</a><a href="connexion.html">Administration</a></span>
+  </div>
+</footer>
+<a class="wa js-wa" href="https://wa.me/221769315518" target="_blank" rel="noopener" aria-label="Écrire sur WhatsApp"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></svg></a>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="js/supabase.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
