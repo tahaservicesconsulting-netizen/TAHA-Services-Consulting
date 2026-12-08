@@ -1,0 +1,3 @@
+const form=document.getElementById('loginForm'),msg=document.getElementById('loginFeedback');
+(async()=>{if(!db){msg.textContent='Configuration Supabase requise avant la première connexion.';return;}const {data}=await db.auth.getSession();if(data.session)location.href='admin.html';})();
+form.addEventListener('submit',async e=>{e.preventDefault();if(!db){msg.textContent='Configure d’abord Supabase dans js/supabase.js.';return;}const fd=new FormData(form);msg.textContent='Connexion...';const {error}=await db.auth.signInWithPassword({email:fd.get('email'),password:fd.get('password')});if(error){msg.textContent='Connexion impossible. Vérifie ton adresse e-mail et ton mot de passe.';}else location.href='admin.html';});
